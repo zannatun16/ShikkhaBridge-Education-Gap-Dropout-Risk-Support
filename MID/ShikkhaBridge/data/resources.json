@@ -1,0 +1,122 @@
+[
+  {
+    "resource_id": "R001",
+    "title": "Rural Merit Stipend",
+    "category": "Scholarship",
+    "provider": "Sample Education Trust",
+    "min_class": 6,
+    "max_class": 12,
+    "max_income": 12000,
+    "deadline": "2027-03-31",
+    "target_subject": "",
+    "description": "Monthly stipend for low-income students."
+  },
+  {
+    "resource_id": "R002",
+    "title": "Class 9-10 Math Remedial Classes",
+    "category": "Tutoring",
+    "provider": "Community Study Circle",
+    "min_class": 9,
+    "max_class": 10,
+    "max_income": null,
+    "deadline": "",
+    "target_subject": "Math",
+    "description": "Free weekend math support."
+  },
+  {
+    "resource_id": "R003",
+    "title": "English Language Support Club",
+    "category": "Tutoring",
+    "provider": "Community Study Circle",
+    "min_class": 6,
+    "max_class": 12,
+    "max_income": null,
+    "deadline": "",
+    "target_subject": "English",
+    "description": "Reading and speaking practice."
+  },
+  {
+    "resource_id": "R004",
+    "title": "Free Textbook & Stationery Pack",
+    "category": "Learning Materials",
+    "provider": "Sample Book Bank",
+    "min_class": 6,
+    "max_class": 10,
+    "max_income": 15000,
+    "deadline": "2027-01-15",
+    "target_subject": "",
+    "description": "Yearly pack of books and stationery."
+  },
+  {
+    "resource_id": "R005",
+    "title": "Science Lab Help Sessions",
+    "category": "Tutoring",
+    "provider": "Sample Science Club",
+    "min_class": 8,
+    "max_class": 12,
+    "max_income": null,
+    "deadline": "",
+    "target_subject": "Science",
+    "description": "Practical science revision."
+  },
+  {
+    "resource_id": "R006",
+    "title": "Peer Mentorship Program",
+    "category": "Mentorship",
+    "provider": "Sample Alumni Network",
+    "min_class": 7,
+    "max_class": 12,
+    "max_income": null,
+    "deadline": "",
+    "target_subject": "",
+    "description": "Older students guide younger students."
+  },
+  {
+    "resource_id": "R007",
+    "title": "Student Counselling Sessions",
+    "category": "Counselling",
+    "provider": "Sample Wellbeing Center",
+    "min_class": 6,
+    "max_class": 12,
+    "max_income": null,
+    "deadline": "",
+    "target_subject": "",
+    "description": "Study stress and motivation support."
+  },
+  {
+    "resource_id": "R008",
+    "title": "Shared Tablet Lending Library",
+    "category": "Digital Access",
+    "provider": "Sample Digital Library",
+    "min_class": 8,
+    "max_class": 12,
+    "max_income": 14000,
+    "deadline": "",
+    "target_subject": "",
+    "description": "Borrow a tablet for online lessons."
+  },
+  {
+    "resource_id": "R009",
+    "title": "SSC Exam Fee Waiver Grant",
+    "category": "Scholarship",
+    "provider": "Sample Education Trust",
+    "min_class": 9,
+    "max_class": 10,
+    "max_income": 10000,
+    "deadline": "2027-02-28",
+    "target_subject": "",
+    "description": "Covers exam registration fees."
+  },
+  {
+    "resource_id": "R010",
+    "title": "Winter Scholarship 2026 (closed)",
+    "category": "Scholarship",
+    "provider": "Sample Foundation",
+    "min_class": 6,
+    "max_class": 12,
+    "max_income": 20000,
+    "deadline": "2026-09-30",
+    "target_subject": "",
+    "description": "Example of an expired opportunity."
+  }
+]

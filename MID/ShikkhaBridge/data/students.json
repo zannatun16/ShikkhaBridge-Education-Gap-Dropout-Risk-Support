@@ -1,0 +1,226 @@
+[
+  {
+    "student_id": "S001",
+    "name": "Rahim Uddin",
+    "class_level": 9,
+    "district": "Gazipur",
+    "monthly_income": 9000,
+    "attendance": 62,
+    "scores": {
+      "Bangla": 55,
+      "English": 38,
+      "Math": 28,
+      "Science": 35,
+      "Social Science": 50
+    },
+    "needs": [
+      "Scholarship",
+      "Tutoring"
+    ]
+  },
+  {
+    "student_id": "S002",
+    "name": "Nusrat Jahan",
+    "class_level": 8,
+    "district": "Dhaka",
+    "monthly_income": 14000,
+    "attendance": 88,
+    "scores": {
+      "Bangla": 72,
+      "English": 65,
+      "Math": 58,
+      "Science": 61,
+      "Social Science": 70
+    },
+    "needs": [
+      "Learning Materials"
+    ]
+  },
+  {
+    "student_id": "S003",
+    "name": "Tanvir Hasan",
+    "class_level": 10,
+    "district": "Sylhet",
+    "monthly_income": 8000,
+    "attendance": 55,
+    "scores": {
+      "Bangla": 40,
+      "English": 30,
+      "Math": 25,
+      "Science": 32,
+      "Social Science": 45
+    },
+    "needs": [
+      "Scholarship",
+      "Tutoring",
+      "Counselling"
+    ]
+  },
+  {
+    "student_id": "S004",
+    "name": "Mim Akter",
+    "class_level": 7,
+    "district": "Rajshahi",
+    "monthly_income": 18000,
+    "attendance": 92,
+    "scores": {
+      "Bangla": 80,
+      "English": 76,
+      "Math": 85,
+      "Science": 78,
+      "Social Science": 82
+    },
+    "needs": [
+      "Mentorship"
+    ]
+  },
+  {
+    "student_id": "S005",
+    "name": "Sabbir Ahmed",
+    "class_level": 9,
+    "district": "Khulna",
+    "monthly_income": 12000,
+    "attendance": 74,
+    "scores": {
+      "Bangla": 60,
+      "English": 45,
+      "Math": 42,
+      "Science": 50,
+      "Social Science": 55
+    },
+    "needs": [
+      "Tutoring",
+      "Digital Access"
+    ]
+  },
+  {
+    "student_id": "S006",
+    "name": "Farzana Islam",
+    "class_level": 11,
+    "district": "Barishal",
+    "monthly_income": 10000,
+    "attendance": 80,
+    "scores": {
+      "Bangla": 66,
+      "English": 52,
+      "Math": 48,
+      "Science": 55,
+      "Social Science": 60
+    },
+    "needs": [
+      "Scholarship"
+    ]
+  },
+  {
+    "student_id": "S007",
+    "name": "Imran Khan",
+    "class_level": 6,
+    "district": "Rangpur",
+    "monthly_income": 7500,
+    "attendance": 70,
+    "scores": {
+      "Bangla": 58,
+      "English": 40,
+      "Math": 36,
+      "Science": 44,
+      "Social Science": 52
+    },
+    "needs": [
+      "Learning Materials",
+      "Scholarship"
+    ]
+  },
+  {
+    "student_id": "S008",
+    "name": "Sumaiya Rahman",
+    "class_level": 12,
+    "district": "Cumilla",
+    "monthly_income": 20000,
+    "attendance": 95,
+    "scores": {
+      "Bangla": 85,
+      "English": 79,
+      "Math": 88,
+      "Science": 82,
+      "Social Science": 84
+    },
+    "needs": [
+      "Mentorship"
+    ]
+  },
+  {
+    "student_id": "S009",
+    "name": "Kamal Hossain",
+    "class_level": 10,
+    "district": "Bogura",
+    "monthly_income": 9500,
+    "attendance": 66,
+    "scores": {
+      "Bangla": 48,
+      "English": 35,
+      "Math": 30,
+      "Science": 38,
+      "Social Science": 46
+    },
+    "needs": [
+      "Tutoring",
+      "Scholarship"
+    ]
+  },
+  {
+    "student_id": "S010",
+    "name": "Lamia Chowdhury",
+    "class_level": 8,
+    "district": "Dhaka",
+    "monthly_income": 11000,
+    "attendance": 83,
+    "scores": {
+      "Bangla": 70,
+      "English": 60,
+      "Math": 55,
+      "Science": 64,
+      "Social Science": 68
+    },
+    "needs": [
+      "Digital Access"
+    ]
+  },
+  {
+    "student_id": "S011",
+    "name": "Arif Mahmud",
+    "class_level": 11,
+    "district": "Gazipur",
+    "monthly_income": 13000,
+    "attendance": 58,
+    "scores": {
+      "Bangla": 52,
+      "English": 41,
+      "Math": 35,
+      "Science": 40,
+      "Social Science": 47
+    },
+    "needs": [
+      "Counselling",
+      "Tutoring"
+    ]
+  },
+  {
+    "student_id": "S012",
+    "name": "Rima Khatun",
+    "class_level": 7,
+    "district": "Sylhet",
+    "monthly_income": 8500,
+    "attendance": 78,
+    "scores": {
+      "Bangla": 64,
+      "English": 50,
+      "Math": 45,
+      "Science": 52,
+      "Social Science": 58
+    },
+    "needs": [
+      "Scholarship",
+      "Learning Materials"
+    ]
+  }
+]
