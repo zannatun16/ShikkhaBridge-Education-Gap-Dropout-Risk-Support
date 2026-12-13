@@ -1,0 +1,4 @@
+data_split,student_count
+train,70163
+test,14963
+validation,14874
